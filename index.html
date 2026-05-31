@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pegasus | Airline Travel Bookings</title>
+    <link rel="favicon" href="PGS.svg" type="image/svg+xml">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="bg-[var(--navy)] text-[var(--white)]">
+        <div class="shell pt-8 pb-12 md:pt-12 md:pb-16">
+            <div class="text-center anim-logo">
+                <h1 class="font-display hero-logo uppercase">Pegasus</h1>
+                <div class="mx-auto mt-2 h-[2px] w-full max-w-[620px] bg-[var(--accent)]"></div>
+            </div>
+
+            <div class="mt-6 flex items-start justify-between gap-4 md:mt-8">
+                <div class="line-rule hidden flex-1 lg:block"></div>
+
+                <nav class="ml-auto w-full lg:w-auto">
+                    <ul class="grid grid-cols-2 gap-x-6 gap-y-3 text-right text-[var(--text-sm)] uppercase tracking-[0.05em] text-[var(--grey-light)] sm:grid-cols-3 lg:flex lg:items-center lg:gap-10">
+                        <li class="anim-nav"><a class="nav-link active" href="#">Flights</a></li>
+                        <li class="anim-nav"><a class="nav-link" href="#routes">Routes</a></li>
+                        <li class="anim-nav"><a class="nav-link" href="#deals">Deals</a></li>
+                        <li class="anim-nav"><a class="nav-link" href="#about">About Us</a></li>
+                        <li class="anim-nav"><a class="nav-link" href="#contact">Contact</a></li>
+                        <li class="anim-nav"><a class="nav-link" href="#signin">Sign In</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="line-rule mt-6"></div>
+
+            <div class="anim-image mt-8 md:mt-10">
+                <img
+                    class="hero-image duotone w-full object-cover"
+                    src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1600&q=80"
+                    alt="Commercial aircraft in flight"
+                >
+            </div>
+
+            <div class="anim-cta mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
+                <button class="btn-core border border-[var(--white)] bg-[var(--white)] px-10 py-[18px] text-[var(--black)] hover:bg-[var(--navy)] hover:text-[var(--white)]" type="button">
+                    Book A Flight →
+                </button>
+                <button class="btn-core border border-[var(--grey-light)] bg-transparent px-10 py-[18px] text-[var(--white)] hover:border-[var(--accent)]" type="button">
+                    Explore Routes
+                </button>
+            </div>
+
+            <p class="mt-4 text-[var(--text-sm)] uppercase tracking-[0.04em] text-[var(--grey-mid)]">
+                Direct Flights From Lilongwe · Kia International
+            </p>
+        </div>
+    </header>
+
+    <section class="bg-[var(--off-white)] text-[var(--black)]">
+        <div class="shell border-y border-[var(--grey-light)]">
+            <form class="grid grid-cols-1 lg:grid-cols-[1fr_1fr_1fr_1fr_1fr_auto]">
+                <div class="field-wrap border-b border-[var(--grey-light)] lg:border-b-0 lg:border-r">
+                    <input id="from" type="text" placeholder=" " value="Lilongwe">
+                    <label for="from">From</label>
+                </div>
+                <div class="field-wrap border-b border-[var(--grey-light)] lg:border-b-0 lg:border-r">
+                    <input id="to" type="text" placeholder=" " value="Nairobi">
+                    <label for="to">To</label>
+                </div>
+                <div class="field-wrap border-b border-[var(--grey-light)] lg:border-b-0 lg:border-r">
+                    <input id="depart" type="date" placeholder=" " value="2026-06-20">
+                    <label for="depart">Depart</label>
+                </div>
+                <div class="field-wrap border-b border-[var(--grey-light)] lg:border-b-0 lg:border-r">
+                    <input id="return" type="date" placeholder=" " value="2026-06-27">
+                    <label for="return">Return</label>
+                </div>
+                <div class="field-wrap border-b border-[var(--grey-light)] lg:border-b-0 lg:border-r">
+                    <select id="passengers" required>
+                        <option value="1" selected>1 Adult</option>
+                        <option value="2">2 Adults</option>
+                        <option value="3">3 Adults</option>
+                        <option value="4">4 Adults</option>
+                    </select>
+                    <label for="passengers">Passengers</label>
+                </div>
+                <button class="btn-core h-full min-h-[88px] border-l border-[var(--black)] bg-[var(--navy)] px-8 text-[var(--white)] hover:outline hover:outline-2 hover:outline-[var(--accent)] hover:outline-offset-[-6px]" type="submit">
+                    Search Flights
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <section id="routes" class="bg-[var(--navy-mid)] text-[var(--white)]">
+        <div class="shell py-14 md:py-20">
+            <p class="text-[var(--text-xs)] uppercase tracking-[0.06em] text-[var(--grey-mid)]">01 / Routes</p>
+            <h2 class="font-serif mt-3 text-[2.1rem] leading-tight md:text-[var(--text-2xl)]">Where Will You Go?</h2>
+
+            <div class="mt-10 border-t border-[var(--grey-dark)]">
+                <article class="routes-row grid grid-cols-[1fr_auto] items-center gap-5 py-6 md:grid-cols-[1fr_auto_auto] md:gap-10">
+                    <div>
+                        <h3 class="font-serif text-[var(--text-xl)] leading-none">Nairobi</h3>
+                        <p class="mt-2 text-[var(--text-xs)] uppercase tracking-[0.04em] text-[var(--grey-mid)]">LLW → NBO</p>
+                    </div>
+                    <p class="text-[var(--text-lg)] uppercase"><span class="text-[var(--accent)]">MKW</span> 315,000</p>
+                    <a class="route-arrow text-2xl text-[var(--grey-mid)]" href="#" aria-label="View Nairobi route">→</a>
+                </article>
+
+                <article class="routes-row grid grid-cols-[1fr_auto] items-center gap-5 py-6 md:grid-cols-[1fr_auto_auto] md:gap-10">
+                    <div>
+                        <h3 class="font-serif text-[var(--text-xl)] leading-none">Johannesburg</h3>
+                        <p class="mt-2 text-[var(--text-xs)] uppercase tracking-[0.04em] text-[var(--grey-mid)]">LLW → JNB</p>
+                    </div>
+                    <p class="text-[var(--text-lg)] uppercase"><span class="text-[var(--accent)]">MKW</span> 283,500</p>
+                    <a class="route-arrow text-2xl text-[var(--grey-mid)]" href="#" aria-label="View Johannesburg route">→</a>
+                </article>
+
+                <article class="routes-row grid grid-cols-[1fr_auto] items-center gap-5 py-6 md:grid-cols-[1fr_auto_auto] md:gap-10">
+                    <div>
+                        <h3 class="font-serif text-[var(--text-xl)] leading-none">Addis Ababa</h3>
+                        <p class="mt-2 text-[var(--text-xs)] uppercase tracking-[0.04em] text-[var(--grey-mid)]">LLW → ADD</p>
+                    </div>
+                    <p class="text-[var(--text-lg)] uppercase"><span class="text-[var(--accent)]">MKW</span> 366,000</p>
+                    <a class="route-arrow text-2xl text-[var(--grey-mid)]" href="#" aria-label="View Addis Ababa route">→</a>
+                </article>
+
+                <article class="routes-row grid grid-cols-[1fr_auto] items-center gap-5 py-6 md:grid-cols-[1fr_auto_auto] md:gap-10">
+                    <div>
+                        <h3 class="font-serif text-[var(--text-xl)] leading-none">Dubai</h3>
+                        <p class="mt-2 text-[var(--text-xs)] uppercase tracking-[0.04em] text-[var(--grey-mid)]">LLW → DXB</p>
+                    </div>
+                    <p class="text-[var(--text-lg)] uppercase"><span class="text-[var(--accent)]">MKW</span> 765,000</p>
+                    <a class="route-arrow text-2xl text-[var(--grey-mid)]" href="#" aria-label="View Dubai route">→</a>
+                </article>
+
+                <article class="routes-row grid grid-cols-[1fr_auto] items-center gap-5 py-6 md:grid-cols-[1fr_auto_auto] md:gap-10">
+                    <div>
+                        <h3 class="font-serif text-[var(--text-xl)] leading-none">London</h3>
+                        <p class="mt-2 text-[var(--text-xs)] uppercase tracking-[0.04em] text-[var(--grey-mid)]">LLW → LHR</p>
+                    </div>
+                    <p class="text-[var(--text-lg)] uppercase"><span class="text-[var(--accent)]">MKW</span> 1,020,000</p>
+                    <a class="route-arrow text-2xl text-[var(--grey-mid)]" href="#" aria-label="View London route">→</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-[var(--off-white)] text-[var(--black)]">
+        <div class="shell py-14 md:py-20">
+            <p class="text-[var(--text-xs)] uppercase tracking-[0.06em] text-[var(--grey-mid)]">02 / Advantage</p>
+            <h2 class="font-serif mt-3 text-[2.1rem] leading-tight md:text-[var(--text-2xl)]">No Nonsense.</h2>
+            <div class="mt-4 border-t border-[var(--black)]"></div>
+
+            <div class="mt-10 grid grid-cols-1 gap-10 md:grid-cols-3 md:gap-8">
+                <article>
+                    <p class="font-display text-[clamp(3rem,6vw,var(--text-3xl))] leading-none text-[var(--grey-light)]">01</p>
+                    <h3 class="mt-3 text-[var(--text-base)] uppercase">Direct Booking - No Middle Man</h3>
+                    <p class="mt-3 text-[var(--text-sm)] leading-relaxed text-[var(--grey-dark)]">
+                        Transparent fares and direct airline inventory from Lilongwe with no third-party handoff.
+                    </p>
+                </article>
+
+                <article>
+                    <p class="font-display text-[clamp(3rem,6vw,var(--text-3xl))] leading-none text-[var(--grey-light)]">02</p>
+                    <h3 class="mt-3 text-[var(--text-base)] uppercase">Real-Time Seat Maps</h3>
+                    <p class="mt-3 text-[var(--text-sm)] leading-relaxed text-[var(--grey-dark)]">
+                        Seat availability updates at booking time so travelers can choose placement without stale layouts.
+                    </p>
+                </article>
+
+                <article>
+                    <p class="font-display text-[clamp(3rem,6vw,var(--text-3xl))] leading-none text-[var(--grey-light)]">03</p>
+                    <h3 class="mt-3 text-[var(--text-base)] uppercase">Lilongwe Departures Priority</h3>
+                    <p class="mt-3 text-[var(--text-sm)] leading-relaxed text-[var(--grey-dark)]">
+                        Optimized scheduling and support built around KIA departures for faster planning and fewer surprises.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="deals" class="bg-[var(--navy)] py-5 text-[var(--grey-mid)]">
+        <div class="border-y border-[var(--grey-dark)] py-3">
+            <div class="ticker-shell">
+                <div class="ticker-track font-display text-[var(--text-xl)] uppercase">
+                    <span class="ticker-copy">LLW → JNB FROM MKW 283,500 <span class="text-[var(--accent)]">·</span> LLW → NBO FROM MKW 315,000 <span class="text-[var(--accent)]">·</span> LLW → ADD FROM MKW 366,000 <span class="text-[var(--accent)]">·</span> LLW → DXB FROM MKW 765,000 <span class="text-[var(--accent)]">·</span> LLW → LHR FROM MKW 1,020,000 <span class="text-[var(--accent)]">·</span></span>
+                    <span class="ticker-copy">LLW → JNB FROM MKW 283,500 <span class="text-[var(--accent)]">·</span> LLW → NBO FROM MKW 315,000 <span class="text-[var(--accent)]">·</span> LLW → ADD FROM MKW 366,000 <span class="text-[var(--accent)]">·</span> LLW → DXB FROM MKW 765,000 <span class="text-[var(--accent)]">·</span> LLW → LHR FROM MKW 1,020,000 <span class="text-[var(--accent)]">·</span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="bg-[var(--off-white)] text-[var(--black)]">
+        <div class="shell py-14 md:py-20">
+            <p class="text-[var(--text-xs)] uppercase tracking-[0.06em] text-[var(--grey-mid)]">03 / About Us</p>
+            <h2 class="font-serif mt-3 text-[2.1rem] leading-tight md:text-[var(--text-2xl)]">Built In Malawi. Flying Global.</h2>
+            <div class="mt-4 border-t border-[var(--black)]"></div>
+
+            <div class="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
+                <p class="text-[var(--text-sm)] leading-relaxed text-[var(--grey-dark)]">
+                    Pegasus is a Lilongwe-rooted booking platform designed for travelers who value clarity over clutter. We keep the journey straightforward: direct pricing, direct routing context, and direct access to real-time flight information.
+                </p>
+                <p class="text-[var(--text-sm)] leading-relaxed text-[var(--grey-dark)]">
+                    Our product philosophy mirrors our brand: structural, precise, and dependable. Every schedule, route option, and fare update is presented with intent so customers can book faster with confidence.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-[var(--navy-mid)] text-[var(--white)]">
+        <div class="shell py-14 md:py-20">
+            <p class="text-[var(--text-xs)] uppercase tracking-[0.06em] text-[var(--grey-mid)]">04 / Contact</p>
+            <h2 class="font-serif mt-3 text-[2.1rem] leading-tight md:text-[var(--text-2xl)]">Reach Pegasus Operations.</h2>
+            <div class="mt-4 border-t border-[var(--grey-dark)]"></div>
+
+            <div class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3 md:gap-8">
+                <article class="border-b border-[var(--grey-dark)] pb-5 md:border-b-0 md:border-r md:pr-6">
+                    <p class="text-[var(--text-xs)] uppercase tracking-[0.05em] text-[var(--grey-mid)]">Office</p>
+                    <p class="mt-3 text-[var(--text-sm)] leading-relaxed">Pegasus Travel Ltd<br>Lilongwe, Malawi</p>
+                </article>
+
+                <article class="border-b border-[var(--grey-dark)] pb-5 md:border-b-0 md:border-r md:pr-6">
+                    <p class="text-[var(--text-xs)] uppercase tracking-[0.05em] text-[var(--grey-mid)]">Email</p>
+                    <p class="mt-3 text-[var(--text-sm)] leading-relaxed">
+                        <a class="nav-link" href="mailto:ops@pegasus.mw">ops@pegasus.mw</a><br>
+                        <a class="nav-link" href="mailto:support@pegasus.mw">support@pegasus.mw</a>
+                    </p>
+                </article>
+
+                <article>
+                    <p class="text-[var(--text-xs)] uppercase tracking-[0.05em] text-[var(--grey-mid)]">Phone</p>
+                    <p class="mt-3 text-[var(--text-sm)] leading-relaxed">
+                        <a class="nav-link" href="tel:+265111000000">+265 111 000 000</a><br>
+                        <span class="text-[var(--grey-mid)]">Mon-Fri, 07:00-18:00 CAT</span>
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer id="signin" class="bg-[var(--black)] text-[var(--grey-mid)]">
+        <div class="shell py-10 md:py-12">
+            <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+                <p class="font-display text-[2.75rem] leading-none text-[var(--white)]">Pegasus</p>
+                <nav>
+                    <ul class="flex flex-wrap items-center gap-x-4 gap-y-2 text-[var(--text-xs)] uppercase tracking-[0.05em]">
+                        <li><a class="nav-link" href="#">Flights</a></li>
+                        <li><a class="nav-link" href="#routes">Routes</a></li>
+                        <li><a class="nav-link" href="#deals">Deals</a></li>
+                        <li><a class="nav-link" href="#about">About Us</a></li>
+                        <li><a class="nav-link" href="#contact">Contact</a></li>
+                        <li><a class="nav-link" href="#signin">Sign In</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="mt-6 border-t border-[var(--grey-dark)]"></div>
+
+            <div class="mt-6 flex flex-col gap-2 text-[var(--text-xs)] uppercase tracking-[0.04em] md:flex-row md:items-center md:justify-between">
+                <p>© 2026 Pegasus Travel Ltd · Lilongwe, Malawi</p>
+                <p>Iata Registered · Licensed Operator</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
